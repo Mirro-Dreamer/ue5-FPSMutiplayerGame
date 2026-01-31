@@ -1,0 +1,43 @@
+# Unreal Engine 5 核心忽略目录（必加）
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# 编译产物与临时文件
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.manifest
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 日志与崩溃文件
+*.log
+*.crash
+*.dmp
+*.runtime-xml
+
+# 着色器自动生成文件
+ShaderAutogen/
+*.ush
+*.usf
+
+# 缓存与临时目录
+webcache_*/
+Crashes/
+Logs/
+ShaderDebugInfo/
+
+# Visual Studio 临时文件
+.vs/
+Binaries/
+
+# 其他无用文件
+*.sarif
+*.bak
+*.tmp
